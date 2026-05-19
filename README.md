@@ -9,6 +9,10 @@
 - `script.js` — плавная прокрутка навигации
 - `assets/hero.svg` — графический элемент для визуала
 - `assets/step1.svg`–`assets/step6.svg` — пошаговые иллюстрации приготовления
+- `assets/photo1.svg`–`assets/photo3.svg` — стильные фотостили для подачи
+- `recipe.html` — отдельная страница рецепта Киевского торта
+- `recipe.pdf` — печатная PDF-инструкция
+- `generate_recipe_pdf.py` — скрипт для обновления PDF из проекта
 - `content/visual-guide.md` — рекомендации по созданию контента
 
 ## Как использовать

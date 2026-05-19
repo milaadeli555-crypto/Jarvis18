@@ -1,0 +1,13 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Фото-стиль 1">
+  <defs>
+    <linearGradient id="photobg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f2e4" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="32" fill="url(#photobg1)" />
+  <rect x="40" y="38" width="160" height="120" rx="24" fill="#fff5eb" />
+  <rect x="55" y="55" width="130" height="80" rx="20" fill="#f8e0cb" />
+  <circle cx="120" cy="125" r="22" fill="#fdc9a4" />
+  <path d="M70 165h100" stroke="#e5b18d" stroke-width="16" stroke-linecap="round" />
+</svg>
