@@ -1,0 +1,251 @@
+:root {
+  --bg: #0b1120;
+  --bg-light: #f7f8fb;
+  --surface: #11182d;
+  --surface-light: #ffffff;
+  --text: #e8ecf8;
+  --text-muted: #9bb0cc;
+  --accent: #6d9eff;
+  --accent-soft: #2a3d70;
+  --border: rgba(255, 255, 255, 0.08);
+  --radius: 24px;
+  --shadow: 0 40px 120px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: radial-gradient(circle at top left, rgba(109, 158, 255, 0.12), transparent 28%),
+    linear-gradient(180deg, #0b1120 0%, #080b15 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(11, 17, 32, 0.9);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header-inner,
+.footer-inner,
+.hero-grid,
+.cards-grid,
+.showcase-grid,
+.contact-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.header-inner {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  padding: 1.25rem 0;
+}
+
+.brand {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: end;
+}
+
+.nav-menu a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: var(--surface-light);
+}
+
+.hero {
+  padding: 4rem 0 3rem;
+}
+
+.hero-grid {
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 620px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  font-size: 0.75rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.03;
+}
+
+.hero-text,
+.card p,
+.showcase-card p,
+footer p,
+.section p {
+  color: var(--text-muted);
+  line-height: 1.85;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.75rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #8eb8ff);
+  color: #0b1120;
+  box-shadow: 0 20px 40px rgba(109, 158, 255, 0.2);
+}
+
+.btn-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: var(--surface-light);
+}
+
+.hero-image {
+  place-self: center;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-light {
+  background: #090d17;
+}
+
+.section-dark {
+  background: #070a12;
+}
+
+.section-header {
+  max-width: 620px;
+  margin-bottom: 2rem;
+}
+
+.section-header.light h2,
+.section-header.light .eyebrow {
+  color: var(--surface-light);
+}
+
+.cards-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card,
+.showcase-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.card h3,
+.showcase-card h3 {
+  margin-bottom: 0.75rem;
+}
+
+.showcase-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-section {
+  grid-template-columns: 1.2fr auto;
+  align-items: center;
+  padding: 3rem 0;
+  gap: 2rem;
+}
+
+.site-footer {
+  padding: 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-inner {
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .cards-grid,
+  .showcase-grid,
+  .contact-section,
+  .header-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-menu {
+    justify-content: start;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

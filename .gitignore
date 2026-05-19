@@ -1,0 +1,15 @@
+# Ignore system files and editor folders
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+*.log
+*.tmp
+
+# Ignore OS metadata
+desktop.ini
+
+# Ignore build artifacts
+dist/
+build/
