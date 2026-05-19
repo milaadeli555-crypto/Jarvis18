@@ -207,10 +207,35 @@ footer p,
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.contact-section {
-  grid-template-columns: 1.2fr auto;
-  align-items: center;
-  padding: 3rem 0;
+.steps-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.step-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 1rem;
+  text-align: center;
+}
+
+.step-card img {
+  width: 120px;
+  margin: 0 auto;
+}
+
+.step-card h3 {
+  margin-top: 0.5rem;
+}
+
+.step-card p {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
   gap: 2rem;
 }
 
@@ -228,6 +253,7 @@ footer p,
   .hero-grid,
   .cards-grid,
   .showcase-grid,
+  .steps-grid,
   .contact-section,
   .header-inner {
     grid-template-columns: 1fr;

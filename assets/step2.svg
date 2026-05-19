@@ -1,0 +1,17 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Взбивание белков">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f7ff" />
+      <stop offset="100%" stop-color="#eef2ff" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="32" fill="url(#bg2)" />
+  <ellipse cx="120" cy="120" rx="70" ry="55" fill="#ffffff" />
+  <path d="M80 110c12-12 32-16 50-8" stroke="#7a91ff" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M78 127c14 8 32 8 50 0" stroke="#7a91ff" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M155 70c-2 20-24 26-40 35-12 7-26 15-34 28" stroke="#5b6dde" stroke-width="12" fill="none" />
+  <path d="M172 60l20 8c6 2 8 10 5 16l-44 70" stroke="#4f5fb8" stroke-width="14" fill="none" stroke-linecap="round" />
+  <path d="M95 42l18 18" stroke="#ffcf66" stroke-width="12" stroke-linecap="round" />
+  <circle cx="62" cy="62" r="22" fill="#fff8e7" />
+  <path d="M56 60l12 12" stroke="#f2b64e" stroke-width="8" stroke-linecap="round" />
+</svg>
